@@ -10,6 +10,14 @@
 
 A single-column A4 resume for MBA graduates and managers in marketing, brand and general management. The name sits large on the left with contact details stacked on the right. Section headings are green small capitals over a thin rule, the education grid has a green header row, and organisations, roles and dates sit in clean rows with square bullets. No photo and no logo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A single-column A4 resume for MBA graduates and managers in marketing, brand and general management.
+
+## Keywords
+
+Mandate resume template, Mandate resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
